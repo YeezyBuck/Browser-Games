@@ -5,7 +5,7 @@ title: "[Bug] "
 labels: bug
 ---
 
-**Game / Gra:** WarShips / Dots / CapRace / Magnets / TicTacToe
+**Game / Gra:** WarShips / Dots / CapRace / Magnets / Ludo / TicTacToe
 
 **What happened? / Co się stało?**
 
